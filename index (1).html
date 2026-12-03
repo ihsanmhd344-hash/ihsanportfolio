@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhammed Ihsan K – Portfolio</title>
+<style>
+:root{--bg:#f6f8fc;--card:#ffffff;--text:#1b2430;--muted:#5b6778;--accent:#0b6fd6;--accent2:#0a8f6a;--line:#dde3ec;--chip:#e8f1fc;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e141d;--card:#161f2c;--text:#e6ebf2;--muted:#9aa7b8;--accent:#5aa9ff;--accent2:#4fd1a5;--line:#263244;--chip:#1c2b40;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e141d;--card:#161f2c;--text:#e6ebf2;--muted:#9aa7b8;--accent:#5aa9ff;--accent2:#4fd1a5;--line:#263244;--chip:#1c2b40;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;padding:18px 0;font-size:.92rem}
+nav a{color:var(--muted)}nav a:hover{color:var(--accent)}
+.hero{padding:36px 0 28px}
+.hero small{color:var(--accent2);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem}
+.hero h1{font-size:clamp(2rem,6vw,3.1rem);margin:6px 0 4px;line-height:1.15}
+.hero h1 span{color:var(--accent)}
+.hero p{max-width:640px;color:var(--muted);font-size:1.05rem}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{padding:10px 18px;border-radius:8px;font-weight:600;font-size:.95rem;border:1px solid var(--accent)}
+.btn.p{background:var(--accent);color:#fff}.btn.p:hover{text-decoration:none;opacity:.9}
+.btn.s:hover{background:var(--chip);text-decoration:none}
+section{padding:26px 0;border-top:1px solid var(--line)}
+h2{font-size:1.25rem;margin:0 0 16px;color:var(--accent);letter-spacing:.02em}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--chip);color:var(--text);padding:5px 12px;border-radius:999px;font-size:.88rem}
+.group{margin-bottom:14px}.group h3{font-size:.85rem;color:var(--accent2);margin:0 0 6px;text-transform:uppercase;letter-spacing:.06em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card h3{margin:0 0 4px;font-size:1.05rem}
+.card .tech{font-size:.8rem;color:var(--accent2);margin-bottom:8px;font-weight:600}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.job-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px}
+.job-head span{color:var(--muted);font-size:.9rem}
+ul{margin:10px 0 0;padding-left:20px;color:var(--muted);font-size:.94rem}li{margin-bottom:5px}
+.contact p{color:var(--muted);margin:0 0 10px}
+footer{padding:22px 0 30px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+
+<header class="hero">
+<small>Data Science &amp; Web Development</small>
+<h1>Hi, I’m <span>Muhammed Ihsan K</span></h1>
+<p>Second-year Multimedia and Web Technology student who builds machine learning projects in Python and modern web interfaces. I’m looking for an internship in data science, machine learning or web development.</p>
+<div class="btns">
+<a class="btn p" href="#projects">View my projects</a>
+<a class="btn s" href="https://github.com/ihsanmhd344-hash" target="_blank" rel="noopener">GitHub</a>
+<a class="btn s" href="#contact">Contact me</a>
+</div>
+</header>
+
+<section id="about">
+<h2>About</h2>
+<p style="margin:0;color:var(--muted)">I’m studying Computer Science with a focus on Multimedia and Web Technology at Nilgiri College of Arts and Science. I completed an 8-week Machine Learning with AI training (94% in the final assessment) and a data science internship at Novox Edtech LLP. I enjoy turning datasets into predictions and ideas into clean, working interfaces.</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="group"><h3>Languages</h3><div class="chips"><span class="chip">Python</span><span class="chip">C</span><span class="chip">C++</span><span class="chip">Java</span><span class="chip">HTML</span><span class="chip">CSS</span></div></div>
+<div class="group"><h3>Data &amp; Machine Learning</h3><div class="chips"><span class="chip">NumPy</span><span class="chip">Pandas</span><span class="chip">Matplotlib</span><span class="chip">Seaborn</span><span class="chip">Scikit-learn</span><span class="chip">Data Analytics</span><span class="chip">SQL</span><span class="chip">Jupyter / Colab</span></div></div>
+<div class="group"><h3>Web &amp; Tools</h3><div class="chips"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Tailwind CSS</span><span class="chip">Framer Motion</span><span class="chip">Git &amp; GitHub</span></div></div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="card">
+<div class="job-head"><strong>Data Science Intern · Novox Edtech LLP</strong><span>Nov 2026 – Dec 2026</span></div>
+<ul>
+<li>Cleaned, preprocessed and explored real-world datasets using NumPy and Pandas.</li>
+<li>Created visualizations with Matplotlib and Seaborn and carried out exploratory data analysis.</li>
+<li>Built and evaluated regression, classification and K-Means clustering models in Scikit-learn.</li>
+<li>Developed and presented an end-to-end capstone project on student performance prediction.</li>
+</ul>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card"><h3>Skin Type Prediction</h3><div class="tech">Python · Jupyter</div><p>Classification model that predicts skin type, with a rule-based engine that suggests personalized skincare routines and products.</p></div>
+<div class="card"><h3>Medical Insurance Cost Prediction</h3><div class="tech">Python · Google Colab</div><p>Analyzed a medical insurance dataset and built a machine learning model to predict insurance costs.</p></div>
+<div class="card"><h3>Metflix</h3><div class="tech">Next.js 14 · TypeScript · Tailwind · Framer Motion</div><p>Netflix-inspired streaming interface with animated interactions and procedurally generated poster art.</p></div>
+<div class="card"><h3>Attendance Predictor</h3><div class="tech">Java · Swing</div><p>Desktop app that shows how many classes a student can miss while staying above the attendance requirement. <a href="https://github.com/ihsanmhd344-hash/AttendancePredictor" target="_blank" rel="noopener">View on GitHub →</a></p></div>
+</div>
+</section>
+
+<section id="education">
+<h2>Education &amp; Certifications</h2>
+<div class="grid">
+<div class="card"><h3>Bachelor of Multimedia, Computer Science</h3><p>Nilgiri College of Arts and Science · 2025 – 2028</p></div>
+<div class="card"><h3>Machine Learning with AI</h3><p>Internshala Trainings · Jan – Feb 2026 · Scored 94%, top performer</p></div>
+<div class="card"><h3>SQL for Data Science</h3><p>Simplilearn</p></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact</h2>
+<p>Open to internships and entry-level opportunities. Feel free to reach out.</p>
+<div class="btns" style="margin-top:0">
+<a class="btn p" href="mailto:ihsanmhd344@gmail.com">ihsanmhd344@gmail.com</a>
+<a class="btn s" href="https://github.com/ihsanmhd344-hash" target="_blank" rel="noopener">github.com/ihsanmhd344-hash</a>
+</div>
+</section>
+
+<footer>© 2026 Muhammed Ihsan K</footer>
+</div>
+</body>
+</html>
